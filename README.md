@@ -1,4 +1,4 @@
-🌐 Web Development Practicals
+🌐 Web Development Projects 
 
 💻 My Web Development Practical Lab Repository
 
